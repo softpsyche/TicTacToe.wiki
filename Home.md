@@ -5,7 +5,7 @@ The purpose of this repository is to try to demonstrate the value of different t
 In order to demonstrate this, we have a repository that contains implementations for simple ttt games as well some AI implementations and very simple console driven UI. It also contains two testing projects, one using a more common low level unit testing approach and another using a [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development) style in specflow. We will compare these two approaches using the following common testing criteria:
 
 * How fast are the tests?
-* How much overlap does the test have (that is, how much code does it invoke that has nothing to do with what is being tested)
+* How much overlap does the test have, that is, how much code does it invoke that has nothing to do with what is being tested?
 * How much code coverage does the approach provide?
 * How good is the test at documenting the domain?
 * Does the testing strategy aid in driving good design? If so, how much?
