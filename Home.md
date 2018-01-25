@@ -12,9 +12,11 @@ In order to demonstrate this, we have a repository that contains implementations
 * How easy is it to identify the source of a breaking change when a test fails?
 * How resilient is the test to refactoring of the implementation?
 
-## First, some definitions please...
+## But first, some definitions please...
 
-Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed t
+Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, these tests have all the following properties:
+
+
 
 
 
