@@ -14,7 +14,16 @@ In order to demonstrate this, we have a repository that contains implementations
 
 ## But first, some definitions please...
 
-Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, these tests have all the following properties:
+Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, we will call these 'Domain tests' and they will have all the following properties:
+
+* The tests are fast. But to be as technical as possible, they are 'fast' because they should NOT cross ANY process boundaries: they do not call out to databases, no-sql stores, APIs or even the file system. Never. Ever. Ever.
+* The tests are independent of each other and can run in parallel in the same process.
+* The tests are designed and built along a well defined domain seam, sometimes referred to as a 'feature'. If there is no real domain seam (which could be the case if this is some cross cutting concern or supporting service), then the tests are built around the 'technical domain' seam (think logging service for example).
+* The tests provide first class documentation of the domain NOT the implementation.
+* The tests are 'high level' enough that they get to be as agnostic as possible to low level implementation details. That is to say, they are 'refactor friendly'
+* These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). 
+
+
 
 
 
