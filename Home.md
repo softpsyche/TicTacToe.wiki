@@ -1,1 +1,1 @@
-Welcome to the TicTacToe wiki!
+# Welcome to the TicTacToe wiki!
