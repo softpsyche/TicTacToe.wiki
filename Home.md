@@ -1,3 +1,16 @@
 # Welcome to the TicTacToe wiki!
 
-The purpose of this repository is to try to demonstrate the value of different testing strategies for a given solution. In this particular case, TicTacToe was selected because it represents a domain that is pretty much universally understood. This allows the reader to focus on comparing testing strategies from the perspective of a 'domain expert' which is something that would be difficult to do with a less ubiquitous problem space. The motivation of this repository is to hopefully convince the reader that a [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development) style approach to testing provides a more robust model of testing, documentation and maintenance vs low level implementation bound unit tests.
+The purpose of this repository is to try to demonstrate the value of different testing strategies for a given solution. In this particular case, tictactoe(ttt) was selected because it represents a domain that is pretty much universally understood. This allows the reader to focus on comparing testing strategies from the perspective of a 'domain expert' which is something that would be difficult to do with a less ubiquitous problem space. The motivation of this repository is to hopefully convince the reader that a [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development) style approach to testing provides a more robust model of testing, documentation and maintenance vs low level implementation bound unit tests. 
+
+In order to demonstrate this, we have a repository that contains implementations for simple ttt games as well some AI implementations and very simple console driven UI. It also contains two testing projects, one using a more common low level unit testing approach and another using a [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development) style in specflow. We will compare these two approaches using the following common testing criteria:
+
+* How fast are the tests?
+* How much overlap does the test have (that is, how much code does it invoke that has nothing to do with what is being tested)
+* How much code coverage does the approach provide?
+* How good is the test at documenting the domain?
+* Does the testing strategy aid in driving good design? If so, how much?
+* How easy is it to identify the source of a breaking change when a test fails?
+* How resilient is the test to refactoring of the implementation?
+
+
+
