@@ -23,7 +23,7 @@ Before we proceed, it is very important to nail down some definitions. Despite m
 * The tests are designed and built along a well defined domain seam, sometimes referred to as a 'feature'. If there is no real domain seam (which could be the case if this is some cross cutting concern or supporting service), then the tests are built around the 'technical domain' seam (think logging service for example).
 * The tests provide first class documentation of the domain NOT the implementation.
 * The tests are 'high level' enough that they get to be as agnostic as possible to low level implementation details. That is to say, they are 'refactor friendly'
-* These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). See the 'What is the shape of my test suite?' below for examples of different testing populations you might have seen in other environments.
+* These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). See the '[What is the shape of my test suite?](https://github.com/softpsyche/TicTacToe/wiki/What-is-the-shape-of-my-test-suite%3F)' for examples of different testing populations you might have seen in other environments.
 
 
 
