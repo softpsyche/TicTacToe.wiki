@@ -12,6 +12,8 @@ In order to demonstrate this, we have a repository that contains implementations
 * How easy is it to identify the source of a breaking change when a test fails?
 * How resilient is the test to refactoring of the implementation?
 
+In addition, this repository contains a single branch. This branch contains a 'code refactor' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. 
+
 ## But first, some definitions please...
 
 Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, we will call these 'Domain tests' and they will have all the following properties:
@@ -21,7 +23,10 @@ Before we proceed, it is very important to nail down some definitions. Despite m
 * The tests are designed and built along a well defined domain seam, sometimes referred to as a 'feature'. If there is no real domain seam (which could be the case if this is some cross cutting concern or supporting service), then the tests are built around the 'technical domain' seam (think logging service for example).
 * The tests provide first class documentation of the domain NOT the implementation.
 * The tests are 'high level' enough that they get to be as agnostic as possible to low level implementation details. That is to say, they are 'refactor friendly'
-* These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). 
+* These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). See the 'What is the shape of my test suite?' below for examples of different testing populations you might have seen in other environments.
+
+
+
 
 
 
