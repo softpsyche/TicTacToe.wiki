@@ -12,7 +12,7 @@ In order to demonstrate this, we have a repository that contains implementations
 * How easy is it to identify the source of a breaking change when a test fails?
 * How resilient is the test to refactoring of the implementation?
 
-In addition, this repository contains a single branch. This branch contains a 'code refactor' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. 
+In addition, this repository contains a single [branch](https://github.com/softpsyche/TicTacToe/tree/refactor_tech_debt_branch). This [branch](https://github.com/softpsyche/TicTacToe/tree/refactor_tech_debt_branch) contains a 'code refactor' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. 
 
 ## But first, some definitions please...
 
