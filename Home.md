@@ -12,7 +12,7 @@ In order to demonstrate this, we have a repository that contains implementations
 * How easy is it to identify the source of a breaking change when a test fails?
 * How resilient is the test to refactoring of the implementation?
 
-In addition, this repository contains a single [branch](https://github.com/softpsyche/TicTacToe/tree/refactor_tech_debt_branch). This [branch](https://github.com/softpsyche/TicTacToe/tree/refactor_tech_debt_branch) contains a 'code refactor' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. This should help convince the reader that a test suite that is domain-centric is far more resilient to technical refactors than more traditional implementation bound unit tests would be.  
+In addition, this repository contains a single branch. This branch contains a '[Code Refactor](https://github.com/softpsyche/TicTacToe/wiki/Code-refactor-branch)' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. This should help convince the reader that a test suite that is domain-centric is far more resilient to technical refactors than more traditional implementation bound unit tests would be.  
 
 ## But first, some definitions please...
 
@@ -24,6 +24,7 @@ Before we proceed, it is very important to nail down some definitions. Despite m
 * The tests provide first class documentation of the domain NOT the implementation.
 * The tests are 'high level' enough that they get to be as agnostic as possible to low level implementation details. That is to say, they are 'refactor friendly'
 * These 'domain tests' represent the bulk of our testing army. All other testing strategies represent a smaller share of the pie in our testing strategy (think of them as special forces there to supplement any gaps where this approach is less ideal). See the '[What is the shape of my test suite?](https://github.com/softpsyche/TicTacToe/wiki/What-is-the-shape-of-my-test-suite%3F)' for examples of different testing populations you might have seen in other environments.
+* These 'domain tests' appropriately mock any dependencies that cross process boundaries and setup such mocks as to facilitate the specification testing that is done (note, sometimes this can be a bit difficult but the tradeoff is explained in depth later on).
 
 
 
