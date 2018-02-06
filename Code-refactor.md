@@ -8,6 +8,6 @@ This individual notified the business unit that this code had some tech debt in 
 
 ### Task
 
-The solution laid out for you was to refactor the code so that all three classes were instead delegating the work of finding the best move to some single place, preferably a new class. 
+The solution laid out for you was to refactor the code so that all three classes were instead delegating the work of finding the best move to some single place, preferably a new class. Do so and then also fix all the necessary tests.
 
 
