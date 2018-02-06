@@ -12,7 +12,7 @@ In order to demonstrate this, we have a repository that contains implementations
 * How easy is it to identify the source of a breaking change when a test fails?
 * How resilient is the test to refactoring of the implementation?
 
-In addition, this repository contains a single branch. This branch contains a '[Code Refactor](https://github.com/softpsyche/TicTacToe/wiki/Code-refactor-branch)' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. This should help convince the reader that a test suite that is domain-centric is far more resilient to technical refactors than more traditional implementation bound unit tests would be.  
+In addition, this repository contains a single branch. This branch contains a '[Code Refactor](https://github.com/softpsyche/TicTacToe/wiki/Code-refactor)' set of changes. The refactor does not apply to changes in any actual domain specifications, but instead represents an optimization or 'tech debt' cleanup. This cleanup represents particular implementations that may be inefficient, redundant, etc. This should help convince the reader that a test suite that is domain-centric is far more resilient to technical refactors than more traditional implementation bound unit tests would be.  
 
 ## But first, some definitions please...
 
