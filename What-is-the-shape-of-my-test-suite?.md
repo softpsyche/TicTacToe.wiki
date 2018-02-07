@@ -5,7 +5,6 @@ Most teams employ tests from all brackets of available testing strategies (unit,
 ### Pyramid model
 A lot of shops may employ a pyramid model. This is a common approach, maybe because unit tests tend to be an easy way to start up a test suite since they are relative cheap and easy to write.
 
-![yo](images/pyramidmodel.jpg)
+![yo](https://github.com/softpsyche/TicTacToe/blob/master/images/DiamondModel.JPG)
 
-[[/images/PyramidModel.JPG|Somestuff]]
 
