@@ -16,7 +16,7 @@ In addition, this repository contains a single branch. This branch contains a '[
 
 ## But first, some definitions please...
 
-Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, we will call these 'Domain tests' and they will have all the following properties:
+Before we proceed, it is very important to nail down some definitions. Despite my best efforts, I have failed to find a good way to describe the specific testing approach that is employed here. By most definitions these tests would be considered closer to unit tests than integration tests. But rather than try to overload these words with yet one more confusing definition, we will instead opt to very specifically delineate what these tests ARE and what they are NOT. So with that being said, we will call these 'Domain tests' or 'DSL' for short (domain specific language) and they will have all the following properties:
 
 * The tests are fast. But to be as technical as possible, they are 'fast' because they should NOT cross ANY process boundaries: they do not call out to databases, no-sql stores, APIs or even the file system. Never. Ever. Ever.
 * The tests are independent of each other and can run in parallel in the same process.
