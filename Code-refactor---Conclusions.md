@@ -1,4 +1,3 @@
-### Conclusions
 You can see the result of this refactor on the code base in the existing [pull request](https://github.com/softpsyche/TicTacToe/pull/1/files). As you can see, a great deal of effort was required to fix all the broken low level unit tests whereas the DSL tests required 0 changes. That is right....zero. Say it with me...  Z  E  R  O. An astute observer may ask the following valid questions however:
 
 * **Sure, no changes were required but is that just because the tests suck? Are they good enough to catch a bug had it been introduced?** _I think the answer is yes. In fact, I tried to introduce bugs myself (see this [branch](https://github.com/softpsyche/TicTacToe/compare/bug_attempts))and was actually astonished to find that the DSL tests were BETTER at catching most bugs i could think of than the low level unit tests.  But you should try it yourself and be the judge.._
