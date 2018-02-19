@@ -15,7 +15,7 @@ So how do we achieve this?
 
 ### Domains to the rescue
 
-
+According to Eric Evans, domains are the reason your software exists at all. Your software should be _**REALLY**_ good at solving some specific problem, hopefully better than any other software out there. So a domain is to a software solution what a core competency is to a business. It should be the ONE thing your software does that no other software does or the one thing it does better than any other software. 
 
 
 
