@@ -1,5 +1,5 @@
 ### Testing as a first class citizen in the SDLC
-Making systems testable is hard. Writing good tests is even harder. Introducing testing into legacy systems (which may not be particularly amenable to it) is even more difficult. Maintaining 'bad' or 'brittle' tests, especially in the face of technical refactors is a nightmare. Often, people will opt to either ditch the refactor or the suite of tests entirely: neither of these outcomes seems responsible from a group of people who wish to call themselves 'engineers'. 
+Making systems testable is hard. Writing good tests is even harder. Introducing testing into legacy systems (which may not be particularly amenable to it) is even more difficult. Maintaining 'bad' or 'brittle' tests, especially in the face of technical refactors is a nightmare. Often, people will opt to either ditch the refactor or the suite of tests entirely: neither of these behaviors seem responsible from a group of people who hold the title 'engineer'. 
 
 Why is this the case?
 
