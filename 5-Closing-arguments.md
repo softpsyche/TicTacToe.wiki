@@ -7,9 +7,15 @@ In my humble opinion, this happens not just because 'testing sucks'. It happens 
 
 ### Testing is 'a thing'. No really, it is...
 
-Just like the motto 'Security by design', I believe we are overdue for a similar concept in testing. What happens in systems where developers consider security only at the end of the project? Very bad things. Much in the same way, I believe this is what happens when we consider testing only as a gate and with no love or creativity. Our dispassionate attitude is likely to lead to highly mediocre outcomes. So how do we change this?
+Just like the motto 'Security by design', I believe we are overdue for a similar concept in testing. What happens in systems where developers consider security only at the end of the project? Very bad things. Much in the same way, I believe this is what happens when we consider testing only as a gate and with no love or creativity. Our dispassionate attitude is likely to lead to highly mediocre outcomes. 
 
-### Domain to the rescue!
+Instead, what if testing was incorporated into _EVERY _ part of the SDLC, even in the *gasp* - design stage? What if we put the same amount of passion into the testing of the system as we did into the design of the system? Could we get as passionate about testing as we are about the new Hello-Kitten-Awesomo framework that we can't wait to use? Could this approach even lead us to reinforce, clarify and strengthen our requirements? I think the answer to all of these questions is: Yes. 
+
+So how do we achieve this?
+
+### Domains to the rescue
+
+
 
 
 
